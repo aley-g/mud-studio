@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Mud Studio</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top bg-white shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand text-dark" href="index.html">
+                <i class="fa-solid fa-shapes me-2 text-secondary"></i>MUD STUDIO
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                
+                <form class="d-none d-lg-flex ms-auto me-3" role="search">
+                    <div class="input-group input-group-sm">
+                        <input class="form-control border-end-0 rounded-start-pill" type="search" placeholder="Search..." aria-label="Search">
+                        <span class="input-group-text bg-white border-start-0 rounded-end-pill">
+                            <i class="fas fa-search text-secondary"></i>
+                        </span>
+                    </div>
+                </form>
+
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="workshops.html">Workshops</a></li>
+                    <li class="nav-item"><a class="nav-link active text-mud" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-3 d-none d-lg-block"><span class="text-secondary opacity-25">|</span></li>
+                    <li class="nav-item ms-3">
+                        <a href="#" class="text-dark me-3 hover-primary"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-dark hover-primary"><i class="fab fa-pinterest fa-lg"></i></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="position-relative text-center text-white d-flex align-items-center justify-content-center" 
+            style="background-image: linear-gradient(rgba(62, 39, 35, 0.7), rgba(62, 39, 35, 0.7)), url('images/wall.jpg'); 
+                   background-size: cover; background-position: center; height: 40vh;">
+        <div class="container">
+            <h1 class="display-3 fw-bold mb-3">Get in Touch</h1>
+            <p class="lead opacity-75 fs-4">We are just a coffee break away.</p>
+        </div>
+    </header>
+
+    <section class="container py-5 my-4">
+        <div class="row g-5">
+            <div class="col-md-5">
+                <div class="d-flex flex-column gap-4">
+                    <div class="contact-item">
+                        <h5 class="font-serif fw-bold"><i class="fas fa-map-pin text-mud me-2"></i>Address</h5>
+                        <p class="text-muted mb-0 ms-4">Levent Mah. Büyükdere Cad. No:183<br>Beşiktaş, Istanbul (Levent Metro Exit)</p>
+                    </div>
+                    <div class="contact-item">
+                        <h5 class="font-serif fw-bold"><i class="fas fa-phone-alt text-mud me-2"></i>Phone</h5>
+                        <p class="text-muted mb-0 ms-4">+90 (212) 280 00 00</p>
+                    </div>
+                    <div class="contact-item">
+                        <h5 class="font-serif fw-bold"><i class="fas fa-envelope text-mud me-2"></i>Email</h5>
+                        <p class="text-muted mb-0 ms-4">hello@mudstudio.com</p>
+                    </div>
+                    
+                    <div class="map-container shadow-sm p-1 bg-white mt-2" style="height: 300px;">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3008.127667364376!2d29.0094!3d41.0765!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cab613b5b15555%3A0x1b1b1b1b1b1b1b1b!2sKanyon%20Shopping%20Mall!5e0!3m2!1sen!2str!4v1634567890123!5m2!1sen!2str" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-7">
+                <div class="bg-white p-5 rounded shadow-lg border-top border-4" style="border-color: var(--mud-primary) !important;">
+                    <h3 class="mb-2 font-serif">Send a Message</h3>
+                    <p class="text-muted mb-4">Have a question about workshops? Fill the form below.</p>
+                    
+                    <form id="contactForm" novalidate>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="name" class="form-label small fw-bold text-secondary">FULL NAME</label>
+                                <input type="text" class="form-control bg-light border-0 py-2" id="name" required>
+                                <div class="invalid-feedback">Please enter your name.</div>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="email" class="form-label small fw-bold text-secondary">EMAIL</label>
+                                <input type="email" class="form-control bg-light border-0 py-2" id="email" required>
+                                <div class="invalid-feedback">Please enter a valid email.</div>
+                            </div>
+                            <div class="col-12">
+                                <label for="subject" class="form-label small fw-bold text-secondary">SUBJECT</label>
+                                <select class="form-select bg-light border-0 py-2" id="subject">
+                                    <option selected>General Info</option>
+                                    <option>Workshop Registration</option>
+                                    <option>Corporate Event</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label for="message" class="form-label small fw-bold text-secondary">MESSAGE</label>
+                                <textarea class="form-control bg-light border-0" id="message" rows="5" required minlength="10"></textarea>
+                                <div class="invalid-feedback">Your message is too short (min 10 chars).</div>
+                            </div>
+                            <div class="col-12 mt-4">
+                                <button type="submit" class="btn btn-mud-submit w-100 py-3 shadow-sm">SEND MESSAGE</button>
+                            </div>
+                        </div>
+                    </form>
+                    
+                    <div id="formSuccess" class="alert alert-success mt-3 d-none align-items-center">
+                        <i class="fas fa-check-circle me-2"></i>
+                        <div><strong>Success!</strong> Your message has been sent. We'll get back to you soon.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center py-4 text-white" style="background-color: var(--mud-dark);">
+        <div class="container">
+            <div class="mb-3">
+                <i class="fa-solid fa-shapes fa-2x mb-2 opacity-50"></i>
+                <h5 class="font-serif">MUD STUDIO</h5>
+            </div>
+            <p class="mb-0 small opacity-75">© 2025 Mud Studio Istanbul. Made with <i class="fas fa-heart text-danger"></i> & Clay.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

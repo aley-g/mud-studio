@@ -1,0 +1,183 @@
+/* ==========================================================================
+   MUD STUDIO - GLOBAL STYLESHEET (2025)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. FONTLAR VE TEMEL AYARLAR
+   -------------------------------------------------------------------------- */
+/* Google Fonts İçe Aktarma (Inter & Playfair Display) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+:root {
+    /* Renk Paleti */
+    --mud-primary: #8D6E63; /* Sütlü Kahve (Ana Renk) */
+    --mud-dark: #3E2723;    /* Bitter Kahve (Koyu Ton) */
+    --mud-light: #F5F5F0;   /* Kirli Beyaz / Kemik */
+    --text-main: #4a4a4a;   /* Okunabilir Koyu Gri Metin */
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-main);
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+/* Başlıklar için Sanatsal Font */
+h1, h2, h3, h4, h5, h6, .navbar-brand, .font-serif {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Sayfa kaydırma çubuğunu sabitle (Sayfa geçişlerinde titremeyi önler) */
+html {
+    overflow-y: scroll;
+}
+
+/* --------------------------------------------------------------------------
+   2. NAVBAR (MENÜ) STİLLERİ
+   -------------------------------------------------------------------------- */
+.navbar-brand {
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #555 !important; /* Bootstrap mavisini ezer */
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--mud-primary) !important;
+}
+
+/* --------------------------------------------------------------------------
+   3. BUTON STİLLERİ (ÖZEL)
+   -------------------------------------------------------------------------- */
+/* Ana Buton (Dolu) */
+.btn-mud, .btn-mud-submit, .btn-mud-fill {
+    background-color: var(--mud-primary);
+    color: white;
+    border: 2px solid var(--mud-primary);
+    border-radius: 50px;
+    padding: 12px 35px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-mud:hover, .btn-mud-submit:hover, .btn-mud-fill:hover {
+    background-color: var(--mud-dark);
+    border-color: var(--mud-dark);
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Çerçeveli Buton (İçi Boş) */
+.btn-mud-outline {
+    background-color: transparent;
+    color: var(--mud-primary);
+    border: 2px solid var(--mud-primary);
+    border-radius: 50px;
+    padding: 10px 30px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-mud-outline:hover {
+    background-color: var(--mud-primary);
+    color: white;
+}
+
+/* --------------------------------------------------------------------------
+   4. KART STİLLERİ (ANASAYFA & WORKSHOPS)
+   -------------------------------------------------------------------------- */
+/* Genel Kart Yapısı */
+.gallery-card, .pricing-card, .feature-card {
+    background-color: white;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    height: 100%;
+    overflow: hidden; /* Resim taşmasını önler */
+}
+
+/* Hover Efekti (Yukarı Kalkma) */
+.gallery-card:hover, .pricing-card:hover, .feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+}
+
+/* About Sayfası Özellik Kartları İçin Sınır Rengi */
+.feature-card:hover {
+    border-color: var(--mud-primary) !important;
+}
+
+/* Workshop Sayfası "Popüler" Kart */
+.card-popular {
+    border: 2px solid var(--mud-primary);
+    position: relative;
+}
+
+.badge-popular {
+    background-color: var(--mud-primary);
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    z-index: 10;
+    font-weight: 600;
+}
+
+/* --------------------------------------------------------------------------
+   5. GÖRSEL DÜZENLEMELERİ (EN KRİTİK KISIM)
+   -------------------------------------------------------------------------- */
+/* Tüm galeri ve ürün resimlerini eşitler */
+.gallery-card img, .pricing-card img {
+    width: 100%;
+    height: 300px;      /* Sabit yükseklik */
+    object-fit: cover;  /* Resmi bozmadan kırpar */
+    transition: transform 0.5s ease;
+}
+
+/* Eğitmen Fotoğrafları (About Sayfası) */
+.instructor-img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border: 3px solid var(--mud-light);
+}
+
+/* --------------------------------------------------------------------------
+   6. FORM VE HARİTA (CONTACT SAYFASI)
+   -------------------------------------------------------------------------- */
+.map-container {
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+}
+
+/* Form tıklandığında çıkan mavi çerçeveyi kahverengi yapar */
+.form-control:focus, .form-select:focus {
+    border-color: var(--mud-primary);
+    box-shadow: 0 0 0 0.25rem rgba(141, 110, 99, 0.25);
+}
+
+/* --------------------------------------------------------------------------
+   7. YARDIMCI SINIFLAR (UTILITIES)
+   -------------------------------------------------------------------------- */
+.text-brown { color: var(--mud-dark) !important; }
+.text-mud { color: var(--mud-primary) !important; }
+.bg-bone { background-color: var(--mud-light) !important; }
+.ls-2 { letter-spacing: 2px; }
+
+/* Footer */
+footer {
+    background-color: var(--mud-dark);
+}

@@ -1,0 +1,60 @@
+PROJECT NAME: Mud Studio Website
+COURSE: Web Design
+STUDENT: Aleyna Gündüz, Melis Baştürk, Sıla Duran
+STUDENT ID: 23051200057, 24351535069, 23051200037
+
+-------------------------------------------------------------------------
+1. PROJECT DESCRIPTION
+-------------------------------------------------------------------------
+This project is a responsive website developed for a fictional ceramics 
+workshop named "Mud Studio". Users can get information about the studio, 
+review workshop prices, filter different workshop categories, and make 
+reservations via the contact form.
+
+-------------------------------------------------------------------------
+2. FILE STRUCTURE
+-------------------------------------------------------------------------
+The project is organized under a single root folder with appropriate subfolders:
+
+mud-studio/
+├── index.html        (Homepage - Introduction and Showcase)
+├── about.html        (Corporate - Studio and Instructor Information)
+├── workshops.html    (Services - Packages, Pricing, and Filtering)
+├── contact.html      (Contact - Map and Validation Form)
+├── css/
+│   └── style.css     (Global Styles and Customizations)
+├── js/
+│   └── script.js     (Form Validation and DOM Manipulation)
+├── images/           (Project Assets)
+└── README.txt        (Project Documentation)
+
+-------------------------------------------------------------------------
+3. TOOLS AND TECHNOLOGIES USED
+-------------------------------------------------------------------------
+The following technologies were used during the development process:
+
+* HTML5 (Semantic Elements)
+* CSS3 (Flexbox & Grid Layout)
+* Bootstrap 5 (Responsive Framework & Grid System)
+* JavaScript (Client-Side Form Validation & Dynamic Filtering)
+* Font Awesome (Icon Library)
+* Google Fonts (Typography)
+* Editor: Visual Studio Code
+
+-------------------------------------------------------------------------
+4. HOW TO VIEW THE SITE
+-------------------------------------------------------------------------
+1.  Download or open the project folder on your computer.
+2.  Double-click the "index.html" file inside the folder or drag and drop 
+    the file into a web browser (Chrome, Edge, Firefox, etc.).
+3.  The website will launch in your default browser.
+
+-------------------------------------------------------------------------
+5. SPECIAL FUNCTIONS
+-------------------------------------------------------------------------
+* **Form Validation:** The form on the contact page is controlled by JavaScript. 
+    It prevents submission if fields are empty and displays a personalized 
+    success message upon valid submission.
+* **Dynamic Filtering:** On the Workshops page, users can filter the 
+    workshops by categories (Show All, Daily, Monthly) using JavaScript-based 
+    buttons.
