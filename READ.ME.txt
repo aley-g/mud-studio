@@ -53,8 +53,15 @@ The following technologies were used during the development process:
 5. SPECIAL FUNCTIONS
 -------------------------------------------------------------------------
 * **Form Validation:** The form on the contact page is controlled by JavaScript. 
-    It prevents submission if fields are empty and displays a personalized 
-    success message upon valid submission.
-* **Dynamic Filtering:** On the Workshops page, users can filter the 
-    workshops by categories (Show All, Daily, Monthly) using JavaScript-based 
-    buttons.
+    It checks required fields (Name, Email, Message) and prevents submission 
+    if fields are invalid. It invokes a custom function to display a 
+    personalized success message with the user's name upon valid submission.
+
+* **Sticky Navigation & Search:** The navigation bar remains fixed at the 
+    top of the screen while scrolling for better user experience. It also 
+    includes a responsive search input as required.
+
+* **Responsive Gallery:** The homepage and workshop pages utilize Bootstrap's 
+    grid system to ensure images and cards adapt seamlessly to mobile, 
+    tablet, and desktop screens without breaking the layout.
+    
